@@ -1,0 +1,16 @@
+Команды для регистрации ваших данных
+
+git config --global user.name "arzy_54-2"
+git config --global user.email "sdfvgbhnj@gmail.com"
+
+
+Команды для иницилизации проекта
+git init     | Начли следить за проектом
+git remote add origin https://github.com/arzy-54-2/oop-74-2.git    Привязка проекта по ссылке
+
+Часта используемые команды
+
+git status
+git add .
+git commit -m "lesson1 added"
+git push origin main
