@@ -25,7 +25,7 @@ class Hero:
 asuna = Hero("Asuna", 100, 1000)
 my_int = 123
 my_int_2 = 123
-my_str = "strsdsa"
+my_str = "strsds"
 
 # print(kirito.name)
 # print(kirito.base_action())
