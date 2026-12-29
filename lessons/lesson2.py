@@ -72,6 +72,6 @@ class D(B,C):
         super().action()
         print("D")
 
-    # print(D.mro())
-    # test_obj = D()
-    # test_obj.action()
+print(D.mro())
+test_obj = D()
+test_obj.action()
