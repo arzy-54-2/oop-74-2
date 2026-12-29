@@ -10,7 +10,8 @@ git remote add origin https://github.com/arzy-54-2/oop-74-2.git    Привяз�
 
 Часта используемые команды
 
-git status |
+git status
 git add .
 git commit -m "lesson1 added"
 git push origin main
+

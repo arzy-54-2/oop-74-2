@@ -16,7 +16,8 @@ class Hero:
         return f"{self.name} Base action"
 
     def cast_spell(self):
-        return "Fire bool"
+        self.base_action()
+        return f"Fire bool"
 
     def rest(self):
         return "Rest"
