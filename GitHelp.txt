@@ -16,3 +16,5 @@ git commit -m "lesson1 added"
 git push origin main
 git restore . или указать путь к файлу
 git reset . или указать путь к файлу
+git branch
+git branch name_branch
