@@ -33,3 +33,10 @@ my_str = "strsds"
 # print(asuna.base_action())
 
 
+dasd
+async def
+    async defs
+    async
+
+
+
